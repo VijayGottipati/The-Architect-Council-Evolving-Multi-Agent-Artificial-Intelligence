@@ -1,0 +1,28 @@
+# Credentials & Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Local Database & State
+data/council.db
+data/reasoning_bank.json
+agents/dna_vault.sqlite
+
+# Logs
+logs/*.log
+logs/*.jsonl
+!logs/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
+.cursorrules
+.build_history/
