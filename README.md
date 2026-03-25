@@ -1,4 +1,4 @@
-# 🏛️ Architect's Council
+# 🏛️ The-Architect-Council: Evolving Multi-Agent Artificial Intelligence
 **A multi-agentic orchestration engine for rigorous technical debate and cognitive agent evolution.**
 
 ---
